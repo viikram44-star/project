@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon Demo</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+padding:0;
+}
+
+/* Cover Image */
+.cover-img{
+height:400px;
+width:100%;
+object-fit:cover;
+}
+
+/* Product Images */
+.product-img{
+height:150px;
+object-fit:cover;
+}
+
+/* Cards equal height */
+.card{
+height:100%;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+<div class="container-fluid px-4">
+
+<a class="navbar-brand" href="#">Amazon Demo</a>
+
+<form class="d-flex w-50">
+<input class="form-control me-2" type="search" placeholder="Search products">
+<button class="btn btn-warning">Search</button>
+</form>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Account</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Orders</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Cart</a></li>
+</ul>
+</div>
+
+</div>
+</nav>
+
+<!-- ALERT -->
+<div class="container-fluid px-4 mt-3">
+<div class="alert alert-success text-center">
+🔥 Big Sale! Up to 50% OFF on Electronics
+</div>
+</div>
+
+<!-- COVER IMAGE -->
+<div class="container-fluid p-0 mt-3">
+<img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da"
+class="img-fluid cover-img w-100">
+</div>
+
+<!-- PRODUCTS -->
+<div class="container-fluid px-4 mt-5">
+<h3 class="text-center text-primary mb-4">Today's Deals</h3>
+
+<div class="row g-4">
+
+<!-- Product 1 -->
+<div class="col-md-3">
+<div class="card shadow h-100">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+class="card-img-top product-img">
+<div class="card-body text-center">
+<h5>Smart Phone</h5>
+<p class="text-success">₹25,000</p>
+<button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#productModal">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+
+<!-- Product 2 -->
+<div class="col-md-3">
+<div class="card shadow h-100">
+<img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+class="card-img-top product-img">
+<div class="card-body text-center">
+<h5>Laptop</h5>
+<p class="text-success">₹55,000</p>
+<button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#productModal">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+
+<!-- Product 3 -->
+<div class="col-md-3">
+<div class="card shadow h-100">
+<img src="https://images.unsplash.com/photo-1518449035767-bf6a9a1a7e2b"
+class="card-img-top product-img">
+<div class="card-body text-center">
+<h5>Headphones</h5>
+<p class="text-success">₹2,500</p>
+<button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#productModal">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+
+<!-- Product 4 -->
+<div class="col-md-3">
+<div class="card shadow h-100">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552"
+class="card-img-top product-img">
+<div class="card-body text-center">
+<h5>Smart Watch</h5>
+<p class="text-success">₹5,000</p>
+<button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#productModal">
+Add to Cart
+</button>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- MODAL -->
+<div class="modal fade" id="productModal">
+<div class="modal-dialog">
+<div class="modal-content">
+
+<div class="modal-header">
+<h5 class="modal-title">Product Added</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+✅ Item successfully added to your cart!
+</div>
+
+<div class="modal-footer">
+<button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- SUPPORT FORM -->
+<div class="container-fluid px-4 mt-5 mb-5">
+<h2 class="text-center mb-3">Customer Support</h2>
+
+<form class="border p-4 rounded shadow">
+<div class="mb-3">
+<label class="form-label">Name</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Message</label>
+<textarea class="form-control"></textarea>
+</div>
+
+<button class="btn btn-primary">Submit</button>
+</form>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+© 2026 Amazon Demo Shopping Page
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
